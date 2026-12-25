@@ -416,16 +416,16 @@ requires-dist = [
     { name = "dworshak-prompt", extras = ["crypto", "typer"], marker = "extra == 'crypto'" },
     { name = "dworshak-prompt", extras = ["typer"], specifier = ">=0.3.11" },
     { name = "dworshak-secret", extras = ["crypto", "typer"], marker = "extra == 'crypto'" },
-    { name = "dworshak-secret", extras = ["typer"], specifier = ">=1.3.5.1" },
+    { name = "dworshak-secret", extras = ["typer"], specifier = ">=1.3.6" },
     { name = "mkdocs", marker = "extra == 'docs'", specifier = ">=1.5,<2" },
     { name = "mkdocs-material", marker = "extra == 'docs'", specifier = ">=9.5" },
-    { name = "pyhabitat", specifier = ">=1.2.7" },
+    { name = "pyhabitat", specifier = ">=1.3.4" },
     { name = "pyinstaller", marker = "extra == 'build'", specifier = ">=6.18.0" },
     { name = "pymdown-extensions", marker = "extra == 'docs'", specifier = ">=10.0" },
     { name = "rich", specifier = ">=13.0.0" },
     { name = "shiv", marker = "extra == 'build'", specifier = ">=1.0.0" },
     { name = "typer", specifier = ">=0.21.0" },
-    { name = "typer-helptree", specifier = "==0.2.10.5" },
+    { name = "typer-helptree", specifier = "==0.2.11" },
 ]
 provides-extras = ["crypto", "typer", "full", "build", "docs"]
 
@@ -499,14 +499,14 @@ typer = [
 
 [[package]]
 name = "dworshak-secret"
-version = "1.3.5.1"
+version = "1.3.6"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "pyhabitat" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/ad/55/8fc0eb1c56bdba9a1a6e33325fa89e568d1a1f06d61fd912178ee27c3a81/dworshak_secret-1.3.5.1.tar.gz", hash = "sha256:9331e25c0888188b27ea726de2e8fc50baa88a2b8d53c86e0619995477d99072", size = 24683, upload-time = "2026-06-16T05:15:33.327Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/dd/ca/c285c023cceadc3349ebc8405bce5a484bdbc09aff411db813ef74fc45fa/dworshak_secret-1.3.6.tar.gz", hash = "sha256:d7b58533a9f7de9b0bb1c459183cd6ac125f71e186debf3c64ad6dcab29712c0", size = 24658, upload-time = "2026-07-07T15:17:35.272Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/52/30/04b01842e61e231874c9d63388ab0436b4e14d8525853b11e4c62af65a2d/dworshak_secret-1.3.5.1-py3-none-any.whl", hash = "sha256:75ae2f771861c2e51f7f7ccfe597c561b52378a26e5c3d747ed7c271fcda0b27", size = 26569, upload-time = "2026-06-16T05:15:31.949Z" },
+    { url = "https://files.pythonhosted.org/packages/1c/18/5425409fc9744912a0f238742a5f267d4dde2e0ce2b97a21e71b7dac30d8/dworshak_secret-1.3.6-py3-none-any.whl", hash = "sha256:c9422cdf11dc6f5474f674a14825c0cbecb05912bac17a1fb5541c635c3d3060", size = 26537, upload-time = "2026-07-07T15:17:33.899Z" },
 ]
 
 [package.optional-dependencies]
@@ -953,11 +953,11 @@ wheels = [
 
 [[package]]
 name = "pyhabitat"
-version = "1.2.7"
+version = "1.3.16"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/c5/48/c43325b59eb05dee9eb972b4348c57efd18e6ee11e89c5d4fb3e926434b3/pyhabitat-1.2.7.tar.gz", hash = "sha256:d8e98e922bad0f4840a978d3182cd0094135e86e75992e75be7b41e0ba2b6853", size = 30494, upload-time = "2026-04-20T19:52:13.933Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/40/dc/a728b1ff63e502e6bf31640e1cc46871b7dd91719be4eeeda5a902627bbc/pyhabitat-1.3.16.tar.gz", hash = "sha256:3cfbda389c22300aa9ad343d660a7fcab2808fc3dfdfec4e4db1423114e76822", size = 40632, upload-time = "2026-09-25T17:47:10.408Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/0c/12/558747847e9cb4f5c3d4fe48d04ad1f9a87d68b31ba8d4d31ecda7fb98ad/pyhabitat-1.2.7-py3-none-any.whl", hash = "sha256:cc70cec06ea7a551136b51f90d419070288549b334ce03dcfabed34b0c09f2a5", size = 31413, upload-time = "2026-04-20T19:52:12.256Z" },
+    { url = "https://files.pythonhosted.org/packages/ca/fc/7b6fd9c666fff69410b3980b106edf5aac83b7a8019a7a5931ff633df5c2/pyhabitat-1.3.16-py3-none-any.whl", hash = "sha256:bab8fcf15c3e390b1cf3f8ebd05834379cc9584a66cbd8dc65623ba790501975", size = 43431, upload-time = "2026-09-25T17:47:08.985Z" },
 ]
 
 [[package]]
@@ -1232,7 +1232,7 @@ wheels = [
 
 [[package]]
 name = "typer-helptree"
-version = "0.2.10.5"
+version = "0.2.11"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click", version = "8.1.8", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10'" },
@@ -1242,9 +1242,9 @@ dependencies = [
     { name = "typer", version = "0.23.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10'" },
     { name = "typer", version = "0.24.1", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.10'" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/e6/12/2a168ded0802073616f9de16a5afbcc5e39fd55f0a4fff1f6f6e9c82b982/typer_helptree-0.2.10.5.tar.gz", hash = "sha256:fa311a2c20cd2d38de53d38823c637972adedca18553e74f9c66743f2a842256", size = 12498, upload-time = "2026-06-16T20:46:12.947Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4f/9b/9ba1f2a02c2c5fde02b28423434551a1ba7933c58a94f4b69296b45ae15b/typer_helptree-0.2.11.tar.gz", hash = "sha256:b497d78f78fb815496655224be5f5d545355157c0a898731ad9908ab76083d57", size = 12476, upload-time = "2026-07-07T14:51:10.115Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/17/cc/74646e9c23285d3f894eb735df2d2e6ffc4752d518e8e7ada3c1f2c69f94/typer_helptree-0.2.10.5-py3-none-any.whl", hash = "sha256:2b41f7006a4fac6e1c7b490c635b4d8f7f558597743611de3afe2b10f89e7ba0", size = 14413, upload-time = "2026-06-16T20:46:11.744Z" },
+    { url = "https://files.pythonhosted.org/packages/9f/33/05b5c45e610e8b6b530dabc1d40fc6167f94b9693ccce2a0147562f02b6a/typer_helptree-0.2.11-py3-none-any.whl", hash = "sha256:173dca5b27f93fc67060484ff468243317d75b94ca3538365d7ecc87bd2bb725", size = 14379, upload-time = "2026-07-07T14:51:08.705Z" },
 ]
 
 [[package]]

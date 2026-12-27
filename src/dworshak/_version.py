@@ -1,6 +1,6 @@
 # src/dworshak/_version.py
-from pathlib import Path
 import logging
+from pathlib import Path
 
 logger = logging.getLogger(__name__)
 
@@ -18,7 +18,7 @@ def get_version() -> str:
 
     # Try metadata (Installed)
     try:
-        from importlib.metadata import version, PackageNotFoundError
+        from importlib.metadata import PackageNotFoundError, version
 
         return version(PACKAGE_NAME)
     except (ImportError, PackageNotFoundError):

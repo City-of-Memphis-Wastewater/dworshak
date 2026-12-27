@@ -1,33 +1,17 @@
 # src/dworshak/cli.py
 from __future__ import annotations
-import typer
+
 import os
-from rich.console import Console
-from rich.panel import Panel
-from rich.table import Table
-from pathlib import Path
 from typing import Optional
+
+import typer
+from rich.console import Console
 from typer_helptree import add_typer_helptree
 
-"""
-from dworshak_secret import (
-    initialize_vault,
-    store_secret,
-    get_secret,
-    remove_secret,
-    list_credentials,
-    check_vault,
-    export_vault,
-    import_records,
-    backup_vault,
-    rotate_key
-)
-"""
-
-from dworshak_secret import cli as secret_cli
 from dworshak_config import cli as config_cli
 from dworshak_env import cli as env_cli
 from dworshak_prompt import cli as prompt_cli
+from dworshak_secret import cli as secret_cli
 
 from ._version import __version__
 from .logging_setup import configure_logging_for_application

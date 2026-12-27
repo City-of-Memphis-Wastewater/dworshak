@@ -1,9 +1,11 @@
 # src/dworshak/logging_setup.py
 from __future__ import annotations
+
 import logging
 import sys
-from rich.logging import RichHandler
+
 from rich.console import Console
+from rich.logging import RichHandler
 
 console = Console(stderr=True)
 

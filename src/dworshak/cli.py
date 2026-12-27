@@ -45,7 +45,7 @@ app = typer.Typer(
     context_settings={
         "ignore_unknown_options": True,
         "allow_extra_args": True,
-        "help_option_names": ["-h", "--help"]
+        "help_option_names": ["-h", "--help"],
     },
 )
 
@@ -63,14 +63,22 @@ app.add_typer(env_app, name="env")
 
 console = Console()
 
-add_typer_helptree(app=app, console=console, version = __version__,hidden=False)
+add_typer_helptree(app=app, console=console, version=__version__, hidden=False)
 
-@app.callback(invoke_without_command=True,no_args_is_help=True)
-def main(ctx: typer.Context,
-    version: Optional[bool] = typer.Option(None, "--version", is_flag=True, help="Show the version."),
-    debug: bool = typer.Option(False, "--debug", "-d", is_flag=True, help="Enable diagnostic logging."),
-    verbose: bool = typer.Option(False, "--verbose", "-v", is_flag=True, help="Enable detail logging.")
-    ):
+
+@app.callback(invoke_without_command=True, no_args_is_help=True)
+def main(
+    ctx: typer.Context,
+    version: Optional[bool] = typer.Option(
+        None, "--version", is_flag=True, help="Show the version."
+    ),
+    debug: bool = typer.Option(
+        False, "--debug", "-d", is_flag=True, help="Enable diagnostic logging."
+    ),
+    verbose: bool = typer.Option(
+        False, "--verbose", "-v", is_flag=True, help="Enable detail logging."
+    ),
+):
     """
     Enable --version
     """
@@ -78,11 +86,13 @@ def main(ctx: typer.Context,
         typer.echo(__version__)
         raise typer.Exit(code=0)
     configure_logging_for_application(debug, verbose)
-    
+
+
 @app.command(hidden=True)
 def setup():
     """Initialize credential vault (hidden shortcut)."""
     os.system("dworshak secret vault setup")
-    
+
+
 if __name__ == "__main__":
     app()

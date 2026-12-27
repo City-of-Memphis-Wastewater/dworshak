@@ -6,6 +6,15 @@ The format is (read: strives to be) based on Keep a Changelog.
 
 ---
 
+## [1.3.7] - 2026-12-27
+### Changed:
+- dworshak-secret to 1.3.8
+- pyhabitat to 1.3.18
+- typer-helptree to 0.2.15
+- Add flake8, pyright, isort, and black to dev deps
+
+---
+
 ## [1.3.6] - 2026-12-24
 ### Changed:
 - semvar

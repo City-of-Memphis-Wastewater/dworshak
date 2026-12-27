@@ -1,11 +1,11 @@
 # src/dworshak/_version.py
 import logging
 from pathlib import Path
+from importlib.metadata import PackageNotFoundError, version
 
 logger = logging.getLogger(__name__)
 
 PACKAGE_NAME = "dworshak"
-
 
 def get_version() -> str:
     # Try local VERSION file (Source/Dev)
@@ -13,16 +13,15 @@ def get_version() -> str:
         version_file = Path(__file__).parent / "VERSION"
         if version_file.exists():
             return version_file.read_text(encoding="utf-8").strip()
-    except Exception:
+    except OSError:
         pass
 
     # Try metadata (Installed)
     try:
-        from importlib.metadata import PackageNotFoundError, version
-
         return version(PACKAGE_NAME)
-    except (ImportError, PackageNotFoundError):
+    except PackageNotFoundError:
         pass
+
     return "0.0.0-unknown"
 
 

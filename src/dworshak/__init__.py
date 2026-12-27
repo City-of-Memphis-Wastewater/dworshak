@@ -3,12 +3,12 @@
 This is not the happy path for scripting usage of the dworshak ecosystem.
 dworshak is not expected to be used programmatically.
 dworshak is for cli usage only, pipx installed.
-Include dworshak-prompt in your project, 
-and then you can also import dworshak_secret, 
+Include dworshak-prompt in your project,
+and then you can also import dworshak_secret,
 etc, for programmatic usage.
 
 Another option, as of April 2026:
-dwroshak_prompt.setup_dworshak_managers() function 
+dwroshak_prompt.setup_dworshak_managers() function
 to return the various manager instances in a dictionary.
 
 """
